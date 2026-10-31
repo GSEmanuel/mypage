@@ -142,7 +142,7 @@ body > div:last-of-type {
 .proyecto-card {
 	background-color: #fff;
 	border-radius: 10px;
-	padding: 25px;
+	overflow: hidden;
 	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 	display: flex;
 	flex-direction: column;
@@ -153,13 +153,28 @@ body > div:last-of-type {
 	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
 }
 
-.proyecto-card h3 {
+.proyecto-img {
+	width: 100%;
+	max-width: 100%;
+	height: 180px;
+	object-fit: cover;
+	display: block;
+}
+
+.proyecto-card-body {
+	padding: 20px 25px 25px;
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+}
+
+.proyecto-card-body h3 {
 	font-size: 1.1rem;
 	margin: 0 0 10px 0;
 	color: #034d6c;
 }
 
-.proyecto-card p {
+.proyecto-card-body p {
 	font-size: 0.95rem;
 	line-height: 1.6;
 	color: #555;
@@ -171,6 +186,18 @@ body > div:last-of-type {
 	color: #f84f07;
 	font-weight: 700;
 	font-size: 0.95rem;
+}
+
+.badge-proximamente {
+	display: inline-block;
+	background-color: #fff3e0;
+	color: #e65100;
+	padding: 6px 14px;
+	border-radius: 20px;
+	font-size: 0.85rem;
+	font-weight: 600;
+	align-self: flex-start;
+	border: 1px solid #ffcc80;
 }
 
 /* ===== CONTACTO ===== */
