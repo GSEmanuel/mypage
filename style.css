@@ -110,13 +110,178 @@ img {
 	flex: 1;
 }
 
-/* ===== DESCRIPCIÓN ===== */
-body > div:last-of-type {
+/* ===== BOTÓN CTA ===== */
+.btn-cta {
+	display: inline-block;
+	background-color: #f84f07;
+	color: #fff !important;
+	padding: 14px 32px;
+	border-radius: 8px;
+	font-size: 1rem;
+	font-weight: 700;
+	transition: background-color 0.3s ease;
+	align-self: flex-start;
+	margin-top: 10px;
+}
+
+.btn-cta:hover {
+	background-color: #034d6c;
+}
+
+/* ===== SOBRE MÍ ===== */
+.sobre-mi {
 	max-width: 960px;
 	margin: 30px auto;
 	padding: 0 30px;
 	font-size: clamp(0.9rem, 2vw, 1rem);
 	line-height: 1.7;
+}
+
+/* ===== SERVICIOS ===== */
+.servicios {
+	max-width: 960px;
+	margin: 40px auto;
+	padding: 0 30px;
+}
+
+.servicios h2 {
+	font-family: 'Rufina', sans-serif;
+	font-size: clamp(1.2rem, 3vw, 1.6rem);
+	color: #034d6c;
+	margin-bottom: 25px;
+}
+
+.servicios-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 20px;
+}
+
+.servicio-card {
+	background-color: #fff;
+	border-radius: 10px;
+	padding: 25px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+	transition: box-shadow 0.3s ease;
+}
+
+.servicio-card:hover {
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.servicio-icon {
+	font-size: 2rem;
+	display: block;
+	margin-bottom: 10px;
+}
+
+.servicio-card h3 {
+	font-size: 1.1rem;
+	margin: 0 0 8px 0;
+	color: #034d6c;
+}
+
+.servicio-card p {
+	font-size: 0.92rem;
+	line-height: 1.6;
+	color: #555;
+	margin: 0;
+}
+
+/* ===== VENTAJAS ===== */
+.ventajas {
+	max-width: 960px;
+	margin: 40px auto;
+	padding: 0 30px;
+}
+
+.ventajas h2 {
+	font-family: 'Rufina', sans-serif;
+	font-size: clamp(1.2rem, 3vw, 1.6rem);
+	color: #034d6c;
+	margin-bottom: 20px;
+}
+
+.ventajas-lista {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.ventajas-lista li {
+	font-size: 0.95rem;
+	line-height: 1.6;
+	padding: 12px 18px;
+	background-color: #fff;
+	border-radius: 8px;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+	border-left: 4px solid #f84f07;
+}
+
+/* ===== PROCESO ===== */
+.proceso {
+	max-width: 960px;
+	margin: 40px auto;
+	padding: 0 30px;
+}
+
+.proceso h2 {
+	font-family: 'Rufina', sans-serif;
+	font-size: clamp(1.2rem, 3vw, 1.6rem);
+	color: #034d6c;
+	margin-bottom: 25px;
+}
+
+.proceso-pasos {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.paso {
+	display: flex;
+	align-items: flex-start;
+	gap: 18px;
+	padding: 16px 20px;
+	background-color: #fff;
+	border-radius: 10px;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.paso-numero {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 36px;
+	height: 36px;
+	border-radius: 50%;
+	background-color: #034d6c;
+	color: #fff;
+	font-weight: 700;
+	font-size: 0.95rem;
+	flex-shrink: 0;
+	margin-top: 2px;
+}
+
+.paso-texto {
+	display: flex;
+	flex-direction: column;
+}
+
+.paso h3 {
+	margin: 0 0 4px 0;
+	font-size: 1rem;
+	color: #034d6c;
+}
+
+.paso p {
+	margin: 0;
+	font-size: 0.92rem;
+	line-height: 1.5;
+	color: #555;
 }
 
 /* ===== PROYECTOS ===== */
@@ -200,6 +365,63 @@ body > div:last-of-type {
 	border: 1px solid #ffcc80;
 }
 
+/* ===== FAQ ===== */
+.faq {
+	max-width: 960px;
+	margin: 40px auto;
+	padding: 0 30px;
+}
+
+.faq h2 {
+	font-family: 'Rufina', sans-serif;
+	font-size: clamp(1.2rem, 3vw, 1.6rem);
+	color: #034d6c;
+	margin-bottom: 20px;
+}
+
+.faq details {
+	background-color: #fff;
+	border-radius: 8px;
+	margin-bottom: 10px;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+	overflow: hidden;
+}
+
+.faq summary {
+	padding: 14px 20px;
+	font-weight: 600;
+	font-size: 0.95rem;
+	cursor: pointer;
+	list-style: none;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.faq summary::before {
+	content: '+';
+	font-size: 1.2rem;
+	font-weight: 700;
+	color: #f84f07;
+	flex-shrink: 0;
+}
+
+.faq details[open] summary::before {
+	content: '−';
+}
+
+.faq summary::-webkit-details-marker {
+	display: none;
+}
+
+.faq details p {
+	padding: 0 20px 16px;
+	margin: 0;
+	font-size: 0.92rem;
+	line-height: 1.6;
+	color: #555;
+}
+
 /* ===== CONTACTO ===== */
 .contacto {
 	max-width: 960px;
@@ -259,8 +481,17 @@ footer {
 		align-items: center;
 	}
 
+	.btn-cta {
+		align-self: center;
+	}
+
 	img {
 		max-width: 320px;
+	}
+
+	.servicios-grid {
+		grid-template-columns: 1fr;
+		max-width: 400px;
 	}
 
 	.proyectos-grid {
@@ -297,12 +528,32 @@ footer {
 		max-width: 260px;
 	}
 
-	body > div:last-of-type {
+	.sobre-mi {
 		padding: 0 15px;
 		margin: 20px auto;
 	}
 
+	.servicios {
+		padding: 0 15px;
+	}
+
+	.ventajas {
+		padding: 0 15px;
+	}
+
+	.proceso {
+		padding: 0 15px;
+	}
+
 	.proyectos {
 		padding: 0 15px;
+	}
+
+	.faq {
+		padding: 0 15px;
+	}
+
+	.contacto {
+		padding: 30px 15px;
 	}
 }
